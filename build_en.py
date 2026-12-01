@@ -177,7 +177,7 @@ def footer(page_label):
     </div>
     <div>
       <h4>Contact</h4>
-      <ul><li><a href="mailto:{EMAIL}">{EMAIL}</a></li><li><a href="tel:+5491162296664">+54 911 6229-6664</a></li><li><a href="tel:+34698187971">+34 698 187 971</a></li><li><a class="button primary" href="/en/contact" style="margin-top:8px">Book a consultation</a></li></ul>
+      <ul><li><a href="mailto:{EMAIL}">{EMAIL}</a></li><li><a href="tel:+5491162296664">+54 911 6229-6664</a></li><li><a href="tel:+34698187971">+34 698 187 971</a></li><li><a class="footer-linkedin" href="https://www.linkedin.com/company/genmasigualdad/" target="_blank" rel="noopener" data-ga="click_linkedin"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>LinkedIn</a></li><li><a class="button primary" href="/en/contact" style="margin-top:8px">Book a consultation</a></li></ul>
     </div>
   </div>
   <div class="footer-bottom">
@@ -693,6 +693,8 @@ def build_service(s):
 # =====================================================================
 # TEAM  /en/team
 # =====================================================================
+LINKEDIN_SVG = '<svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>'
+
 BIOS = [
     dict(img=("/img/panel-maria-rosa.webp", 640, 1099), reverse=False,
          name="Mar&#237;a Rosa Diez de Ulzurrun", role="Executive Director",
@@ -700,14 +702,16 @@ BIOS = [
              "Sociologist and MA in Social Policy (University of Buenos Aires). Coordinator of Argentina's national registry of violence against women (RUCVM). Lecturer at UNTREF and on undergraduate and postgraduate courses covering gender violence, workplace harassment and the production of gender statistics.",
              "A specialist in designing, analysing and communicating the information behind public gender policy. She has travelled the country delivering workshops under the RUCVM, training public officials, community leaders and civil society organisations.",
          ],
-         creds="UBA &#183; INDEC &#183; UNTREF &#183; RUCVM"),
+         creds="UBA &#183; INDEC &#183; UNTREF &#183; RUCVM",
+         linkedin="https://www.linkedin.com/in/mar%C3%ADa-rosa-diez-de-ulzurrun-magari%C3%B1os-a65b2a39/"),
     dict(img=("/img/equipo1.webp", 500, 338), reverse=True,
          name="Laura Fabiana Rodr&#237;guez", role="Director of Projects",
          paras=[
              "Geographer and MA in Gender, Society and Policy (FLACSO). Coordinator of the Gender Unit at INDEC, Argentina's national statistics institute. Trainer on awareness and prevention of gender-based violence.",
              "Project evaluator for civil society work on preventing and eliminating violence against women, for the UN Trust Fund to End Violence against Women.",
          ],
-         creds="FLACSO &#183; INDEC &#183; UN Women &#183; UN Trust Fund"),
+         creds="FLACSO &#183; INDEC &#183; UN Women &#183; UN Trust Fund",
+         linkedin="https://www.linkedin.com/in/laura-fabiana-rodriguez-30120128/"),
     dict(img=("/img/equipo3.webp", 500, 338), reverse=False,
          name="Jos&#233; Ignacio Sampedro", role="Director of Legal Affairs",
          paras=[
@@ -730,12 +734,20 @@ def build_team():
     people = [{"@type": "Person", "name": b["name"].replace("&#237;", "i").replace("&#233;", "e"),
                "jobTitle": b["role"], "worksFor": {"@type": "Organization", "name": "GEN+ Igualdad"}}
               for b in BIOS]
+    for pr, b in zip(people, BIOS):
+        if b.get("linkedin"):
+            pr["sameAs"] = [b["linkedin"]]
     h = head("Our Team | GEN+ Igualdad &#8212; Gender Equality Specialists",
              "A senior team from Argentina's national statistics institute, FLACSO, UNTREF, UN Women and legal practice in Argentina and Spain. The people who design the work deliver it.",
              p, extra_schema=[{"@context": "https://schema.org", "@type": "ItemList",
                                "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": pr}
                                                    for i, pr in enumerate(people)]}])
     h += header(p)
+    def li_html(b):
+        if not b.get("linkedin"):
+            return ""
+        return ('\n      <a class="bio-link" href="' + b["linkedin"] + '" target="_blank" rel="noopener" aria-label="LinkedIn profile of '
+                + b["name"] + ' (opens in a new tab)">' + LINKEDIN_SVG + '</a>')
     bios_html = ""
     for b in BIOS:
         src, w, ht = b["img"]
@@ -746,7 +758,7 @@ def build_team():
     <div class="bio-copy">
       <h2>{b["name"]}</h2><h4>{b["role"]}</h4>
       {ps}
-      <p class="credentials">{b["creds"]}</p>
+      <p class="credentials">{b["creds"]}</p>{li_html(b)}
     </div>
   </article>
 '''
