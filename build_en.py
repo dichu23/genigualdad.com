@@ -715,6 +715,13 @@ BIOS = [
              "He served in the Women, Gender and Diversity Unit of Argentina's Ministry of Security (2009&#8211;2023) and at National Criminal Investigation Prosecutor's Office No. 31 (2006&#8211;2009). He now practises independently, advising victims of gender-based violence, and leads GEN+ Igualdad's operation in Spain.",
          ],
          creds="USC &#183; Argentine Ministry of Security &#183; National Prosecutor's Office"),
+    dict(img=("/img/leticia-torre.webp", 640, 889), reverse=True,
+         name="Leticia Torre", role="Research and Equality Policy Development Coordinator",
+         paras=[
+             "Sociologist (University of Buenos Aires) and Master in Public Administration and Policy (Universidad de San Andr&#233;s). Lecturer at UFLO University. Specialist in gender equality and diversity policy at national and international public bodies.",
+             "An expert in designing and implementing monitoring and evaluation systems for institutional strategies, producing and analysing the information that supports decision-making. She has extensive experience in statistical analysis and has led research projects.",
+         ],
+         creds="UBA &#183; UdeSA &#183; UFLO"),
 ]
 
 
