@@ -591,7 +591,7 @@ SERVICES = [
         ],
         who="HR and legal leadership, equality committees, organisations facing a live case, and individuals who need specialist legal protection.",
         extra_h2="Who leads it",
-        extra_p="Jos&#233; Ignacio Sampedro, a lawyer with an LLM in Transnational Business and Digital Technology Law (University of Santiago de Compostela). He served in the Women, Gender and Diversity Unit of Argentina's Ministry of Security between 2009 and 2023, and advises victims of gender-based violence in independent practice.",
+        extra_p="Jos&#233; Ignacio Sampedro, a lawyer with an LLM in Transnational Business and Digital Technology Law (University of Santiago de Compostela). He served in the Women, Gender and Diversity Unit of Argentina's Ministry of Security between 2009 and 2023.",
         deliverables=[
             "Legal opinions and reports",
             "Policies and procedures reviewed or drafted",
@@ -703,6 +703,7 @@ BIOS = [
              "A specialist in designing, analysing and communicating the information behind public gender policy. She has travelled the country delivering workshops under the RUCVM, training public officials, community leaders and civil society organisations.",
          ],
          creds="UBA &#183; INDEC &#183; UNTREF &#183; RUCVM",
+         creds_html='<ul class="credentials credentials-ref"><li>University of Buenos Aires (UBA)</li><li>National Institute of Statistics and Census of Argentina (INDEC)</li><li>National University of Tres de Febrero (UNTREF)</li><li>National Registry of Cases of Violence against Women (RUCVM)</li></ul>',
          linkedin="https://www.linkedin.com/in/mar%C3%ADa-rosa-diez-de-ulzurrun-magari%C3%B1os-a65b2a39/"),
     dict(img=("/img/equipo1.webp", 500, 338), reverse=True,
          name="Laura Fabiana Rodr&#237;guez", role="Director of Projects",
@@ -711,21 +712,24 @@ BIOS = [
              "Project evaluator for civil society work on preventing and eliminating violence against women, for the UN Trust Fund to End Violence against Women.",
          ],
          creds="FLACSO &#183; INDEC &#183; UN Women &#183; UN Trust Fund",
+         creds_html='<ul class="credentials credentials-ref"><li>Latin American Faculty of Social Sciences (FLACSO)</li><li>National Institute of Statistics and Census of Argentina (INDEC)</li><li>UN Women</li><li>UN Trust Fund to End Violence against Women</li></ul>',
          linkedin="https://www.linkedin.com/in/laura-fabiana-rodriguez-30120128/"),
     dict(img=("/img/equipo3.webp", 500, 338), reverse=False,
          name="Jos&#233; Ignacio Sampedro", role="Director of Legal Affairs",
          paras=[
              "Lawyer with an LLM in Transnational Business and Digital Technology Law (University of Santiago de Compostela). Specialist in applying a gender perspective within legal practice.",
-             "He served in the Women, Gender and Diversity Unit of Argentina's Ministry of Security (2009&#8211;2023) and at National Criminal Investigation Prosecutor's Office No. 31 (2006&#8211;2009). He now practises independently, advising victims of gender-based violence, and leads GEN+ Igualdad's operation in Spain.",
+             "He served in the Women, Gender and Diversity Unit of Argentina's Ministry of Security (2009&#8211;2023) and at National Criminal Investigation Prosecutor's Office No. 31 (2006&#8211;2009). He leads GEN+ Igualdad's operation in Spain.",
          ],
-         creds="USC &#183; Argentine Ministry of Security &#183; National Prosecutor's Office"),
+         creds="USC &#183; Argentine Ministry of Security &#183; National Prosecutor's Office",
+         creds_html='<ul class="credentials credentials-ref"><li>University of Santiago de Compostela (USC)</li><li>Argentine Ministry of Security</li><li>National Criminal Investigation Prosecutor&#8217;s Office No. 31</li></ul>'),
     dict(img=("/img/leticia-torre.webp", 640, 889), reverse=True,
          name="Leticia Torre", role="Research and Equality Policy Development Coordinator",
          paras=[
              "Sociologist (University of Buenos Aires). Completed the coursework of the Master&#8217;s programme in Public Administration and Policy (Universidad de San Andr&#233;s). Lecturer at UFLO University. Specialist in gender equality and diversity policy at national and international public bodies.",
              "An expert in designing and implementing monitoring and evaluation systems for institutional strategies, producing and analysing the information that supports decision-making. She has extensive experience in statistical analysis and has led research projects.",
          ],
-         creds="UBA &#183; UdeSA &#183; UFLO"),
+         creds="UBA &#183; UdeSA &#183; UFLO",
+         creds_html='<ul class="credentials credentials-ref"><li>University of Buenos Aires (UBA)</li><li>Universidad de San Andr&#233;s (UdeSA)</li><li>Universidad de Flores (UFLO)</li></ul>'),
 ]
 
 
@@ -758,7 +762,7 @@ def build_team():
     <div class="bio-copy">
       <h2>{b["name"]}</h2><h4>{b["role"]}</h4>
       {ps}
-      <p class="credentials">{b["creds"]}</p>{li_html(b)}
+      {b.get("creds_html") or ('<p class="credentials">' + b["creds"] + '</p>')}{li_html(b)}
     </div>
   </article>
 '''

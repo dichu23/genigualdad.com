@@ -600,3 +600,6 @@ footer ul a{display:inline-block;padding:7px 0}
 /* LinkedIn de la empresa en el footer */
 footer .footer-linkedin{align-items:center;display:inline-flex;gap:8px}
 footer .footer-linkedin .icon{height:16px;width:16px}
+/* Referencias de siglas en fichas de equipo */
+.bio-copy .credentials-ref{display:grid;gap:4px;list-style:none;margin-left:0;padding-left:0}
+.bio-copy .credentials-ref li{margin:0;padding:0}

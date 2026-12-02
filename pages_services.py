@@ -191,7 +191,7 @@ equipo_body = f"""
     <div class="bio-copy">
       <h2>José Ignacio Sampedro</h2><h4>Director de asuntos jurídicos</h4>
       <p>Abogado con Máster en Derecho Transnacional de la Empresa y las Tecnologías Digitales (Universidad de Santiago de Compostela). Especialista en perspectiva de género aplicada al ámbito jurídico.</p>
-      <p>Integró la Unidad de Mujeres, Géneros y Diversidad del Ministerio de Seguridad de la Nación (2009–2023) y la Fiscalía Nacional en lo Criminal de Instrucción N.º 31 (2006–2009). Actualmente ejerce de manera independiente, asesorando a víctimas de violencia basada en género, y lidera la operación de Gen+ Igualdad en España.</p>
+      <p>Integró la Unidad de Mujeres, Géneros y Diversidad del Ministerio de Seguridad de la Nación (2009–2023) y la Fiscalía Nacional en lo Criminal de Instrucción N.º 31 (2006–2009). Lidera la operación de Gen+ Igualdad en España.</p>
       <p class="credentials">USC · Ministerio de Seguridad de la Nación · Fiscalía Nacional</p>
     </div>
   </article>
