@@ -722,7 +722,7 @@ BIOS = [
     dict(img=("/img/leticia-torre.webp", 640, 889), reverse=True,
          name="Leticia Torre", role="Research and Equality Policy Development Coordinator",
          paras=[
-             "Sociologist (University of Buenos Aires) and Master in Public Administration and Policy (Universidad de San Andr&#233;s). Lecturer at UFLO University. Specialist in gender equality and diversity policy at national and international public bodies.",
+             "Sociologist (University of Buenos Aires). Completed the coursework of the Master&#8217;s programme in Public Administration and Policy (Universidad de San Andr&#233;s). Lecturer at UFLO University. Specialist in gender equality and diversity policy at national and international public bodies.",
              "An expert in designing and implementing monitoring and evaluation systems for institutional strategies, producing and analysing the information that supports decision-making. She has extensive experience in statistical analysis and has led research projects.",
          ],
          creds="UBA &#183; UdeSA &#183; UFLO"),
