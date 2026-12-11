@@ -126,6 +126,8 @@ def head(title, desc, en_path, extra_schema=None, preload_hero=False):
   <link rel="stylesheet" href="/styles.css">
   <script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{GA_ID}');</script>
+  <script>window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};</script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 '''
