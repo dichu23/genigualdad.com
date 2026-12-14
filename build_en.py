@@ -735,7 +735,7 @@ BIOS = [
     dict(img=("/img/ezequiel-di-sciullo.webp", 640, 889), reverse=False,
          name="Ezequiel Di Sciullo", role="Co-founder &#183; Business Development &amp; Communications",
          paras=[
-             "He co-founded GEN+ Igualdad and is the person who walks each organisation through the work from the first conversation: he listens to what they need, puts the proposal together and follows the project through to the end. He is the link between client companies and our team of professionals, and he is behind our marketing and website, so that what we do reaches the people who need it.",
+             "He co-founded GEN+ Igualdad and is the person who walks each organisation through the work from the first conversation: he listens to what they need, puts the proposal together and follows the project through to the end. He is the link between the organisations that choose us and our team of professionals, and he is behind our marketing and website, so that what we do reaches the people who need it.",
          ],
          creds_html="",
          linkedin="https://www.linkedin.com/in/ezedisciullo"),
