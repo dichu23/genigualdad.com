@@ -604,5 +604,6 @@ footer .footer-linkedin .icon{height:16px;width:16px}
 .bio-copy .credentials-ref{display:grid;gap:4px;list-style:none;margin-left:0;padding-left:0}
 .bio-copy .credentials-ref li{margin:0;padding:0}
 
-.bio-photo-sm{max-width:260px;justify-self:center}
-.bio-photo-sm img{max-height:340px}
+/* Fotos de equipo: mismo formato 4:5 y paspartú */
+.bio .bio-photo{width:100%;max-width:300px;justify-self:center;overflow:visible;background:var(--white);padding:10px;border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(34,28,46,.35)}
+.bio .bio-photo img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
