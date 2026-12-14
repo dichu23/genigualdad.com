@@ -733,7 +733,7 @@ BIOS = [
          creds="UBA &#183; UdeSA &#183; UFLO",
          creds_html='<ul class="credentials credentials-ref"><li>University of Buenos Aires (UBA)</li><li>Universidad de San Andr&#233;s (UdeSA)</li><li>Universidad de Flores (UFLO)</li></ul>'),
     dict(img=("/img/ezequiel-di-sciullo.webp", 640, 889), reverse=False,
-         name="Ezequiel Di Sciullo", role="Director of Business Development and Operations",
+         name="Ezequiel Di Sciullo", role="Co-founder &#183; Business Development &amp; Communications",
          paras=[
              "He co-founded GEN+ Igualdad and is the person who walks each organisation through the work from the first conversation: he listens to what they need, puts the proposal together and follows the project through to the end. He is the link between client companies and our team of professionals, and he is behind our marketing and website, so that what we do reaches the people who need it.",
          ],
