@@ -603,3 +603,6 @@ footer .footer-linkedin .icon{height:16px;width:16px}
 /* Referencias de siglas en fichas de equipo */
 .bio-copy .credentials-ref{display:grid;gap:4px;list-style:none;margin-left:0;padding-left:0}
 .bio-copy .credentials-ref li{margin:0;padding:0}
+
+.bio-photo-sm{max-width:260px;justify-self:center}
+.bio-photo-sm img{max-height:340px}
