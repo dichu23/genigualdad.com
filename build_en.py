@@ -409,7 +409,7 @@ def build_home():
       <p class="credentials">INDEC &#183; FLACSO &#183; UN Women</p></div>
     </article>
     <article>
-      <div class="card-photo"><img src="/img/equipo3.webp" alt="Jos&#233; Ignacio Sampedro" width="500" height="338" loading="lazy" decoding="async"></div>
+      <div class="card-photo"><img src="/img/jose-ignacio-sampedro.webp" alt="Jos&#233; Ignacio Sampedro" width="500" height="338" loading="lazy" decoding="async"></div>
       <div><h3>Jos&#233; Ignacio Sampedro</h3><h4>Director of Legal Affairs</h4>
       <p>Lawyer, LLM in Transnational Business and Digital Technology Law (University of Santiago de Compostela). Served in the Women, Gender and Diversity Unit of Argentina's Ministry of Security (2009&#8211;2023).</p>
       <p class="credentials">Ministry of Security &#183; USC Galicia</p></div>
@@ -716,7 +716,7 @@ BIOS = [
          creds="FLACSO &#183; INDEC &#183; UN Women &#183; UN Trust Fund",
          creds_html='<ul class="credentials credentials-ref"><li>Latin American Faculty of Social Sciences (FLACSO)</li><li>National Institute of Statistics and Census of Argentina (INDEC)</li><li>UN Women</li><li>UN Trust Fund to End Violence against Women</li></ul>',
          linkedin="https://www.linkedin.com/in/laura-fabiana-rodriguez-30120128/"),
-    dict(img=("/img/equipo3.webp", 500, 338), reverse=False,
+    dict(img=("/img/jose-ignacio-sampedro.webp", 500, 338), reverse=False,
          name="Jos&#233; Ignacio Sampedro", role="Director of Legal Affairs",
          paras=[
              "Lawyer with an LLM in Transnational Business and Digital Technology Law (University of Santiago de Compostela). Specialist in applying a gender perspective within legal practice.",
